@@ -195,7 +195,7 @@ const sorted = [...(data.states as StateInfo[])].sort((a, b) =>
     font-family: system-ui, sans-serif;
   }
   @media (prefers-color-scheme: dark) {
-    .ev { --ev-none: #4a4e55; --ev-line: #16181c; --ev-ink: #0b0b0c; --ev-panel: #d3d6d9; --ev-muted: #a3a8b0; --ev-greenbutton: #528317; }
+    .ev { --ev-ink: #000; --ev-muted: #6b7d5a; }
   }
   .ev-controls { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-bottom: 0.75rem; }
   .ev-controls input, .ev-controls button {
@@ -274,5 +274,10 @@ const sorted = [...(data.states as StateInfo[])].sort((a, b) =>
 
 @media (max-width: 600px) {
   .ev-list th:nth-child(3), .ev-list td:nth-child(3) { display: none; }
+}
+
+@media (prefers-color-scheme: dark) {
+  .ev-legend, .ev-tip small, .ev-list td:nth-child(3) { color: #000; }
+  .ev-list th { background: var(--sage); color: #000; }
 }
 </style>

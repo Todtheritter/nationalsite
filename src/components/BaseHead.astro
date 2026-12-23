@@ -31,6 +31,8 @@ const { title, description, image = FallbackImage } = Astro.props;
 	href={new URL('rss.xml', Astro.site)}
 />
 <meta name="generator" content={Astro.generator} />
+<!-- Keep the Dark Reader extension from recoloring the site's own dark-mode theme -->
+<meta name="darkreader-lock" />
 
 <Font cssVariable="--font-atkinson" preload />
 
